@@ -8,8 +8,10 @@ BugReports: https://github.com/rostools/AdvancedR3/issues
 Imports: 
     fs,
     here,
+    knitr,
     tarchetypes,
-    targets
+    targets,
+    tidyselect
 Suggests: 
     styler,
     usethis
