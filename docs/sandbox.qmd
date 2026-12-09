@@ -25,3 +25,16 @@ cv_risk |>
   group_by(name) |>
   summarise(across(value, list(mean = mean, sd = sd)))
 ```
+
+
+## Plot of counts
+
+```{r}
+cv_risk |> 
+  select(where(is.logical)) |> 
+  pivot_longer(everything()) |> 
+  ggplot(aes(x = value)) + 
+  geom_bar() +
+  facet_wrap(vars(name))
+```
+
