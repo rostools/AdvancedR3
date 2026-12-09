@@ -25,3 +25,34 @@ create_plot_counts <- function(data) {
     ggplot2::geom_bar() +
     ggplot2::facet_wrap(ggplot2::vars(name))
 }
+
+
+#' Fit the model to the data and get the results.
+#'
+#' @param data The data to fit.
+#' @param model The formula.
+#'
+#' @returns A tibble of the results.
+#'
+fit_model <- function(data, model) {
+  subsetted_data <- data |>
+    dplyr::select(all.vars(model))
+
+  transformed_data <- subsetted_data |>
+    dplyr::mutate(dplyr::across(tidyselect::where(is.numeric), \(x) {
+      as.vector(scale(x))
+    }))
+
+  fitted_model <- stats::glm(
+    formula = model,
+    data = transformed_data,
+    family = stats::binomial
+  )
+
+  fitted_model |>
+    broom::tidy(exponentiate = TRUE) |>
+    dplyr::mutate(
+      model = deparse(model, width.cutoff = 200),
+      .before = tidyselect::everything()
+    )
+}
