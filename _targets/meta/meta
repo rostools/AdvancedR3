@@ -1,11 +1,11 @@
 name|type|data|command|depend|seed|path|time|size|bytes|format|repository|iteration|parent|children|seconds|warnings|error
-data_file|stem|a526a9847c71d124|60a2c80039c2d770|2c530c1562a7fbd1|-679625259|data/cv-risk.csv|t20795.4095826243s|s55849b|55849|file|local|vector|||0.01||
-cv_risk|stem|057f4a1e76846e77|7c422b644919eedf|9cb1fa119dbf2efa|1068222765||t20796.5638176728s|s15497b|15497|rds|local|vector|||2.19||
-plot_counts|stem|8d1d39f92132069f|e55826817b5e1902|e15aa29b8849a44c|1921648811||t20796.5638436759s|s155106b|155106|rds|local|vector|||1.95||
-table_descriptive_stats|stem|0609550f9f333f64|ccf11ef3a393cfb8|7728e661a30eaf61|1291134815||t20796.5638458493s|s440b|440|rds|local|vector|||0.06||
+data_file|stem|81c48b66a2c359af|60a2c80039c2d770|2c530c1562a7fbd1|-679625259|data/cv-risk.csv|t20797.3969856073s|s55348b|55348|file|local|vector|||0.007||
+cv_risk|stem|f6597f042a6e172f|7c422b644919eedf|6f4ac9583042cd7c|1068222765||t20797.397306334s|s15501b|15501|rds|local|vector|||0.162||
+model_results|stem|2295e31662b22843|853756ae3c7528ef|06bf13c7633cac01|-1523611067||t20797.39731071s|s1541b|1541|rds|local|vector|||0.33||
+plot_counts|stem|76695c78ac76dedc|e55826817b5e1902|46daebd7d05065c3|1921648811||t20797.3973176536s|s148955b|148955|rds|local|vector|||0.531||
+table_descriptive_stats|stem|b5b8b53164d37c5a|ccf11ef3a393cfb8|123320a22a39f07b|1291134815||t20797.3973180587s|s440b|440|rds|local|vector|||0.021||
 create_plot_counts|function|54d5cbcd06b86c07
 fit_model|function|d1ac76c6b5c7f6fb
 create_table_descriptive_stats|function|151c725494c7dfbb
 fit_all_models|function|cf8aaf7434271955
-model_results|stem|f455f0b2ff560a90|853756ae3c7528ef|909ac115d38c0a9e|-1523611067||t20797.3588953847s|s1542b|1542|rds|local|vector|||1.37||
-report|stem|e2e0ed1a517286c0|a304e7b50b9027df|34fd92e11dc3bbe5|787668912|docs/report.html*docs/report.qmd|t20797.3593003559s|s40234b|40234|file|local|vector|||33.27|pakke 'quarto' blev bygget under R version 4.5.3|
+report|stem|f0b0b858a8785a5f|a304e7b50b9027df|981303456d49653b|787668912|docs/report.html*docs/report.qmd|t20797.3989183098s|s29661b|29661|file|local|vector|||6.342||
