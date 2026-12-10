@@ -11,6 +11,8 @@ format: html
 #| include: false
 
 library("targets")
+library(tidyverse)
+source(here::here("R/functions.R"))
 tar_config_set(store = here::here("_targets"))
 cv_risk <- tar_read(cv_risk)
 ```
@@ -38,6 +40,26 @@ tar_read(plot_counts)
 library(tidyverse)
 tar_read(model_results) |>
   filter(str_detect(predictor, term)) |>
-  select(-term, -statistic, -p.value) |> 
+  select(-term, -statistic, -p.value)|>
+  round_numeric_columns(2)|>
+  dplyr::mutate(
+    # If doing task 4.
+    adjustments = map_chr(model, \(model) {
+      word(model, start = 5:20) |>
+        str_subset("\\+", negate = TRUE) |>
+        str_c(collapse = ", ")
+    }),
+    # To join the column values for task 2.
+    estimate_se = glue::glue("{estimate} ({std.error})"),
+    .after = model
+  ) |>
+  # Renaming columns for task 3.
+  rename(
+    `Estimate (SE)` = estimate_se,
+    Outcome = outcome,
+    # If task 4 was done.
+     Adjustments = adjustments,
+    Predictor = predictor
+  ) |> 
   knitr::kable()
 ```

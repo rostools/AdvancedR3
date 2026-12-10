@@ -82,3 +82,18 @@ fit_all_models <- function(data) {
       .before = tidyselect::everything()
     )
 }
+
+#' Round numeric coumns
+#'
+#' @param data tibble
+#' @param digits no. of digits
+#'
+#' @returns
+
+round_numeric_columns <- function(data, digits) {
+  data |>
+    dplyr::mutate(dplyr::across(
+      tidyselect::where(is.numeric),
+      \(x) round(x, digits = digits)
+    ))
+}
