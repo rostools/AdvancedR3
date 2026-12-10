@@ -12,6 +12,7 @@ Imports:
     here,
     knitr,
     purrr,
+    stringr,
     tarchetypes,
     targets,
     tidyselect

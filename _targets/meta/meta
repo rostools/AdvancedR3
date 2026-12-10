@@ -1,9 +1,11 @@
 name|type|data|command|depend|seed|path|time|size|bytes|format|repository|iteration|parent|children|seconds|warnings|error
-create_plot_counts|function|54d5cbcd06b86c07
-fit_model|function|d1ac76c6b5c7f6fb
-create_table_descriptive_stats|function|151c725494c7dfbb
 data_file|stem|a526a9847c71d124|60a2c80039c2d770|2c530c1562a7fbd1|-679625259|data/cv-risk.csv|t20795.4095826243s|s55849b|55849|file|local|vector|||0.01||
 cv_risk|stem|057f4a1e76846e77|7c422b644919eedf|9cb1fa119dbf2efa|1068222765||t20796.5638176728s|s15497b|15497|rds|local|vector|||2.19||
 plot_counts|stem|8d1d39f92132069f|e55826817b5e1902|e15aa29b8849a44c|1921648811||t20796.5638436759s|s155106b|155106|rds|local|vector|||1.95||
 table_descriptive_stats|stem|0609550f9f333f64|ccf11ef3a393cfb8|7728e661a30eaf61|1291134815||t20796.5638458493s|s440b|440|rds|local|vector|||0.06||
-report|stem|fe265ab0111b96f5|16668cff52c9e773|e5295d80ad61ef6e|787668912|docs/report.html*docs/report.qmd|t20796.5642263928s|s23720b|23720|file|local|vector|||32.9|pakke 'quarto' blev bygget under R version 4.5.3|
+create_plot_counts|function|54d5cbcd06b86c07
+fit_model|function|d1ac76c6b5c7f6fb
+create_table_descriptive_stats|function|151c725494c7dfbb
+fit_all_models|function|cf8aaf7434271955
+model_results|stem|f455f0b2ff560a90|853756ae3c7528ef|909ac115d38c0a9e|-1523611067||t20797.3588953847s|s1542b|1542|rds|local|vector|||1.37||
+report|stem|e2e0ed1a517286c0|a304e7b50b9027df|34fd92e11dc3bbe5|787668912|docs/report.html*docs/report.qmd|t20797.3593003559s|s40234b|40234|file|local|vector|||33.27|pakke 'quarto' blev bygget under R version 4.5.3|
